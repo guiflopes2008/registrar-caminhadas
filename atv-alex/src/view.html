@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard de Atividades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="sidebar">
+        <div class="perfil">
+            <img src="perfil.png" alt="perfil">
+            <div class="nome">Usuário_03</div>
+            <div class="stats">
+                <p>2  Atividades</p>
+                <p>50  Calorias</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- CONTEÚDO CENTRAL -->
+    <div class="container">
+
+        <div class="tabs">
+            <div class="tab active" id="tabCorrida">Corrida</div>
+            <div class="tab" id="tabCaminhada">Caminhada</div>
+        </div>
+
+        <!-- FORMULÁRIO -->
+        <div class="card">
+            <h3>Crie sua atividade</h3>
+
+            <form id="atividadeForm">
+                <input type="text" id="tipo" placeholder="Tipo da atividade (Ex: Caminhada)">
+                <input type="number" id="distancia" placeholder="Distância (Ex: 1000 metros)">
+                <input type="number" id="duracao" placeholder="Duração (min)">
+                <input type="number" id="calorias" placeholder="Calorias (Ex: 300)">
+                <button>Registrar</button>
+            </form>
+        </div>
+
+        <h3>Suas Atividades</h3>
+        <div id="listaAtividades"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
